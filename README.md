@@ -1,4 +1,4 @@
-# Proyecto Base de Datos: Conflicto Armado en Colombia 🇨🇴
+# Proyecto Base de Datos: Conflicto Armado en Colombia
 
 *[Read this in English below](#english-version)*
 
@@ -24,7 +24,7 @@ Este repositorio contiene el diseño, modelado e implementación de una base de 
 - `Documento Técnico (Grupo 1).pdf` / `PROY2Grupo1Nov20.pdf`: Documentación técnica, modelo entidad-relación y justificación del diseño.
 - `DemoJuego.java`: Demo interactivo en consola para probar consultas a la base de datos simulando un juego de investigación.
 
-## 🚀 Ejecución y Pruebas (Demo JDBC)
+## Ejecución y Pruebas (Demo JDBC)
 
 Para ejecutar el archivo `DemoJuego.java`, ten en cuenta los siguientes requisitos:
 
@@ -70,7 +70,7 @@ This repository contains the design, modeling, and implementation of a relationa
 - `Documento Técnico (Grupo 1).pdf` / `PROY2Grupo1Nov20.pdf`: Technical documentation, entity-relationship model, and design justification.
 - `DemoJuego.java`: Interactive console demo to test database queries simulating an investigation game.
 
-## 🚀 Execution and Testing (JDBC Demo)
+## Execution and Testing (JDBC Demo)
 
 To run the `DemoJuego.java` file, please note the following requirements:
 
